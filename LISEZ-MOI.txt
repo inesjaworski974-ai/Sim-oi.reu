@@ -1,0 +1,23 @@
+# Site web S.I.M.
+
+Site multipage statique prêt à être déployé sur GitHub Pages ou Netlify.
+
+## Pages incluses
+- index.html : accueil
+- services.html : les six domaines d'expertise + réseaux informatiques / Wi-Fi
+- offres.html : les trois offres
+- realisations.html : galerie préparée pour les photos réelles
+- a-propos.html : présentation de l'entreprise
+- avis.html : avis clients
+- contact.html : coordonnées, horaires et carte
+- devis.html : demande de devis
+- mentions-legales.html : mentions à compléter
+
+## À finaliser avant publication
+1. Ajouter les vraies adresses des comptes Instagram et Facebook dans `footer()` (liens actuellement volontairement neutres car les URL des comptes n'ont pas été communiquées).
+2. Compléter les mentions légales (hébergeur, responsable de publication et politique de confidentialité).
+3. Ajouter les photos authentiques des réalisations dans `realisations.html`.
+4. Le logo officiel est appelé depuis l'URL actuellement publiée : https://inesjaworski974-ai.github.io/Sim-oi.re/logo.png. Le fichier logo n'est pas recréé ni retouché.
+
+## Déploiement
+Placer tous les fichiers du dossier à la racine du dépôt GitHub Pages. `index.html` est la page d'accueil.
