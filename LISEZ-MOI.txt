@@ -1,23 +1,14 @@
-# Site web S.I.M.
+S.I.M. – SITE WEB MULTIPAGE
 
-Site multipage statique prêt à être déployé sur GitHub Pages ou Netlify.
+Publication GitHub Pages
+1. Créez un dépôt GitHub public (ex. sim-site).
+2. Envoyez TOUS les fichiers et dossiers de ce dossier à la racine du dépôt.
+3. Dans Settings > Pages, choisissez Deploy from a branch, branche main, dossier / (root), puis Save.
+4. Le site sera publié à https://VOTRE-PSEUDO.github.io/sim-site/
 
-## Pages incluses
-- index.html : accueil
-- services.html : les six domaines d'expertise + réseaux informatiques / Wi-Fi
-- offres.html : les trois offres
-- realisations.html : galerie préparée pour les photos réelles
-- a-propos.html : présentation de l'entreprise
-- avis.html : avis clients
-- contact.html : coordonnées, horaires et carte
-- devis.html : demande de devis
-- mentions-legales.html : mentions à compléter
-
-## À finaliser avant publication
-1. Ajouter les vraies adresses des comptes Instagram et Facebook dans `footer()` (liens actuellement volontairement neutres car les URL des comptes n'ont pas été communiquées).
-2. Compléter les mentions légales (hébergeur, responsable de publication et politique de confidentialité).
-3. Ajouter les photos authentiques des réalisations dans `realisations.html`.
-4. Le logo officiel est appelé depuis l'URL actuellement publiée : https://inesjaworski974-ai.github.io/Sim-oi.re/logo.png. Le fichier logo n'est pas recréé ni retouché.
-
-## Déploiement
-Placer tous les fichiers du dossier à la racine du dépôt GitHub Pages. `index.html` est la page d'accueil.
+IMPORTANT
+- Le logo officiel est conservé sans modification et chargé depuis l'adresse existante : https://inesjaworski974-ai.github.io/Sim-oi.re/logo.png
+- Les liens Instagram et Facebook sont des emplacements réservés : remplacez href="#" par les URL officielles des comptes avant publication.
+- Les informations légales relatives à l'hébergeur, au responsable de publication et à la confidentialité sont à compléter.
+- La galerie Réalisations comporte des emplacements à remplacer par des photos réelles de chantiers.
+- Le formulaire de devis prépare un e-mail vers le service commercial ; il ne stocke pas les demandes sur le site.
